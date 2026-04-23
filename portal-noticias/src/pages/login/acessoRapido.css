@@ -1,0 +1,24 @@
+.ar-container { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 1rem; 
+  padding: 1rem; 
+  max-width: 400px; 
+  margin: 0 auto; 
+}
+.ar-list { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 1rem; 
+}
+.ar-item { 
+  padding: 1rem; 
+  border: 1px solid #ccc; 
+  text-align: center; 
+  border-radius: 4px; 
+  background: #f7f7f7; 
+  cursor: pointer; 
+}
+.ar-item:hover { 
+  background: #eaeaea; 
+}
